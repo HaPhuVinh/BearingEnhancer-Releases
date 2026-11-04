@@ -1,7 +1,7 @@
 {
-  "appVersion": "2.6.1.4",
-  "appUrl": "https://github.com/HaPhuVinh/BearingEnhancer-Releases/releases/download/v2.6.1.x/BearingEnhancerCAN_2.6.1.4.zip",
-  "appSha256": "E7F21A00E9D4A610923FF997DAC149446217936303219F8B94050B4B317532EA",
+  "appVersion": "2.6.2.0",
+  "appUrl": "https://github.com/HaPhuVinh/BearingEnhancer-Releases/releases/download/v2.6.2.x/BearingEnhancerCAN_2.6.2.0.zip",
+  "appSha256": "6875B2DE74F5F5FE22E4570A3C8E90139D1EAF3C1B1E0159662998FC1C95BFC8",
 
   "updaterVersion": "1.0.0.0",
   "updaterUrl": "https://github.com/HaPhuVinh/BearingEnhancer-Releases/releases/download/v2.6.1.1/FormUpdater.zip",
